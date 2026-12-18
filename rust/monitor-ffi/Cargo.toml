@@ -1,0 +1,17 @@
+[package]
+name = "monitor_ffi"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Flutter Rust Bridge entry points for ResMonitor"
+
+[lib]
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+flutter_rust_bridge = "=2.13.0"
+monitor-core = { path = "../monitor-core" }
+tokio.workspace = true
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(frb_expand)'] }

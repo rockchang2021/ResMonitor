@@ -1,0 +1,10 @@
+[package]
+name = "monitor-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Headless sampler for ResMonitor"
+
+[dependencies]
+monitor-core = { path = "../monitor-core" }
+serde_json.workspace = true

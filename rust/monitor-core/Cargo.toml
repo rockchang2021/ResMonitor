@@ -1,0 +1,15 @@
+[package]
+name = "monitor-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Platform collectors and derived metrics for ResMonitor"
+
+[dependencies]
+serde.workspace = true
+sysinfo.workspace = true
+nvml-wrapper.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+tempfile = "3"
